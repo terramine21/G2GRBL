@@ -21,3 +21,8 @@ pip install PySide6 gerbonara shapely pyclipr numpy svgwrite
 
 Пока через запуск run_g2grbl.bat
 
+# Пример
+
+![Интерфейс программы](readme_img/1.png)
+
+![Пример открытия SVG в lightburn(е)](readme_img/2.png)
